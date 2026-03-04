@@ -1,0 +1,2 @@
+# smart-perishable-monitoring-systems-for-large-scale-supermarkets-
+The Smart Perishable Monitoring System is a smart solution used to monitor perishable items like fruits, vegetables, dairy products, and medicines. It uses sensors to track conditions such as temperature and humidity to prevent spoilage. The system helps reduce wastage, maintain product quality, and ensure safe storage of perishable goods.
